@@ -66,7 +66,7 @@
 
 <p align="center">
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4FC3F7?style=for-the-badge&logo=linkedin&logoColor=black)](www.linkedin.com/in/ashmitnarkhede)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4FC3F7?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/ashmitnarkhede)
 
 </p>
 
